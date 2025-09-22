@@ -1,0 +1,551 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding-top: 80px;
+  font-family: 'Arial', sans-serif;
+  background: #f9f9f9;
+  color: #fff;
+}
+
+/* Navbar */
+header {
+  width: 100%;
+  top: 0;
+  left: 0;
+  position: fixed;
+  background: #0d162b;
+  z-index: 1000;
+  box-shadow: 0 2px 3px rgba(8, 8, 8, 0.66);
+
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+.logo span {
+  color: #00bfff;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* width: 100%; */
+  padding: 10px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+.nav-links a:hover {
+  color: #00bfff;
+}
+.hero-buttons a{
+  margin: 0 10px;
+  width: 50px;
+}
+  .butn {
+  margin-top: 20px;
+  background: #00bfff;
+  padding: 8px 15px;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.butn:hover {
+  background: #0088cc;
+}
+.butn-outline {
+  border: 1px solid #00bfff;
+  padding: 8px 15px;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+.butn-outline:hover {
+  background: #00bfff;
+  color: #fff;
+}
+
+
+/* Hero */
+.hero {
+  padding: 60px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #0d162b;
+}
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+.hero-img img {
+   width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #00bfff;
+}
+.hero-text {
+  max-width: 600px;
+}
+.hero-text h1 {
+  font-size: 40px;
+  margin: 10px 0;
+  color: #00bfff;
+}
+.hero-text h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+.hero-text p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* Social Icons */
+.social-icons {
+  margin-bottom: 20px;
+}
+.social-icons a {
+  margin-right: 10px;
+  font-size: 20px;
+  color: #fff;
+  transition: 0.3s;
+}
+.social-icons a:hover {
+  color: #00bfff;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 60px auto;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.stat h2 {
+  font-size: 40px;
+  color: #00bfff;
+  font-weight: bold;
+}
+
+.stat p {
+  color: #ccc;
+  margin-top: 8px;
+}
+
+
+
+/* About Section */
+.about {
+  background: #111;   /* dark background */
+  padding: 80px 100px;
+  color: #fff;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* Profile Image */
+.about-img {
+  position: relative;
+  display: inline-block;
+  perspective: 1000px; /* allows 3D effect */
+}
+
+.about-img img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  position: relative;
+  z-index: 3;
+}
+
+/* Common style for both rings */
+.border-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  border: 1px solid transparent;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* First ring (tight around image) */
+.border1 {
+  width: 260px;  /* just bigger than img */
+  height: 260px;
+  border-top: 3px solid #00aaff;
+  animation: rotate2 7s linear infinite;
+}
+
+/* Second ring (slightly bigger, opposite rotation) */
+.border2 {
+  width: 260px;
+  height: 260px;
+  border-bottom: 3px solid #ff00cc;
+  animation: rotate2 7s linear infinite;
+}
+
+/* Clockwise rotation */
+@keyframes rotate1 {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Counter-clockwise rotation */
+@keyframes rotate2 {
+  from { transform: translate(-50%, -50%) rotate(360deg); }
+  to   { transform: translate(-50%, -50%) rotate(0deg); }
+}
+
+
+/* Text Content */
+.about-text {
+  max-width: 600px;
+}
+
+.about-text h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #00bfff; /* blue title */
+}
+
+.about-text p {
+  line-height: 1.6;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+/* Button */
+.btn1 {
+  display: inline-block;
+  padding: 12px 25px;
+  border: 2px solid #00bfff;
+  border-radius: 25px;
+  text-decoration: none;
+  color: #00bfff;
+  transition: 0.3s;
+}
+
+.btn1:hover {
+  background: #00bfff;
+  color: #111;
+}
+
+
+/* Bio Section */
+.bio {
+  padding: 80px 10%;
+  background: #f9f9f9;
+}
+
+.bio-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.bio-img img {
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #00aaff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.bio-text {
+  flex: 1;
+}
+
+.bio-text h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.bio-text p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+  color: #555;
+}
+
+.bio-info {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.bio-info li {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.skills h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.skills ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skills ul li {
+  background: #00aaff;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #00aaff;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #0077cc;
+}
+
+
+
+
+
+/* SERVICES */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* boilerplate for additional sections starts here  */
+.bio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #6c63ff, #4a47a3);
+  color: #fff;
+}
+
+.bio-content {
+  text-align: center;
+}
+
+.bio-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.bio-content p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+/* boilerplate for additional sections ends here*/
+
+  
+/* A Quick Introduction starts here */
+  .Quick  {
+  padding: 80px 10%;
+  background: #f9f9f9;
+  color: #333;
+  
+}
+
+.Quick-container {
+  max-width: 900px;
+  margin: auto;
+}
+.Quick-container h2{
+  margin-bottom: 30px;
+  font-size: 30px;
+
+}
+.Quick-container p {
+  line-height: 1.6;
+  font-size: 19px;
+  margin-bottom: 20px;
+}
+/* A Quick Introduction ends here */
+
+/* this is why i lead section starts here */
+.why-lead {
+  background: linear-gradient(135deg, #6c63ff, #4a47a3);
+  color: #fff;
+  text-align: center;
+  padding: 80px 10%;
+}
+
+.why-lead-container {
+  max-width: 900px;
+  margin: auto;
+  
+}
+
+.why-lead h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.why-lead p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+/* this is why i lead section ends here */
+
+/* Timeline Section start here */
+.timeline-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.timeline-container h2 {
+  text-align: center;
+  font-size: 35px;
+  color: #000000; /* yellow */
+  margin-bottom: 50px;
+}
+
+.timeline {
+  position: relative;
+  border-left: 2px solid #ff0000;
+  padding-left: 20px;
+}
+
+.timeline-item {
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background-color: #ff0000;
+  border-radius: 50%;
+  position: absolute;
+  left: -6px;
+  top: 5px;
+}
+
+.timeline-item .content {
+  padding-left: 10px;
+}
+
+.timeline-item .date {
+  font-size: 0.85em;
+  color: #0066ff; /* gray */
+}
+
+.timeline-item h3 {
+  color: #000000;
+  margin: 5px 0;
+}
+
+.timeline-item p {
+  font-size: 0.95em;
+  color: #000000;
+}
+.card-icon{
+  font-size: 1.8rem;
+  color: blue;
+  margin-right: 20px;
+  margin-top: 5px;
+
+}
+/* Timeline Section ends here */
+
+.leader{
+  background-color: #000000;
+}
+.row-leader{
+  text-align: center;
+  padding: 40px;
+  font-size: 25px;
+}
+ .text-leader{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+
+.text-colum{
+  margin-bottom: 40px;
+  background: #161515;
+  border: 1px solid #434242;
+  margin: 15px;
+  width: 430px;
+  height: 150px;
+  border-radius: 15px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+.text-colum:hover{
+  border: 1px solid #0066ff;
+}
+.text-colum h2{
+  color: #0066ff;
+  margin-bottom: 7px;
+}
+
+
+   
+/* Active Section */
+
+

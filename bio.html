@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="bio.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- 🔹 Navigation -->
+<header>
+  <nav class="navbar">
+    <div class="logo">Port<span>Folio</span></div>
+    <!-- Hamburger for mobile -->
+    <ul>
+      <li><a href="#" id="homeLink">Home</a></li>
+      <li><a href="#" id="aboutLink">About</a></li>
+      <li><a href="#" id="skillsLinkBtn">Skills</a></li>
+      <li><a href="#" id="servicesLink">Services</a></li>
+      <li><a href="#" id="portfolioLink">Portfolio</a></li>
+      <li><a href="#" id="contactLink">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+  <!-- 🔹 Home Section -->
+  <section id="home" class="section active">
+    <section class="hero ">
+     <div class="hero-content">
+      <div class="hero-img">
+        <!-- Replace profile.jpg with your picture -->
+        <img src="mypro.png" alt="Ombeni Mangaiko">
+      </div>
+      <div class="intro-text">
+        <h3>Hello, I'm</h3>
+        <h1><span>Ombeni Mangaiko</span></h1>
+        <h3>And I'm a <span class="highlight" id="role-text"></span></h3>
+        <p>
+          Passionate Front-End Developer specializing in creating responsive, user-friendly, 
+          and modern web applications. Skilled in HTML, CSS, JavaScript, and building 
+          interactive designs.
+        </p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+        <div class="hero-buttons">
+          <a href="#contact" class="butn">Hire Me</a>
+          <a href="#contact" class="butn-outline">Contact Me</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="stat">
+        <h2>3+</h2>
+        <p>Years Experience</p>
+      </div>
+      <div class="stat">
+        <h2>20+</h2>
+        <p>Projects Completed</p>
+      </div>
+      <div class="stat">
+        <h2>10+</h2>
+        <p>Happy Clients</p>
+      </div>
+      <div class="stat">
+        <h2>50+</h2>
+        <p>Cups of Coffee ☕</p>
+      </div>
+    </div>
+    </section>
+
+    <!-- about section  -->
+  <section class="about active" id="about">
+  <div class="about-container">
+    <!-- Profile Image -->
+    <div class="about-img surround-border">
+  <div class="border-circle border1"></div>
+  <div class="border-circle border2"></div>
+  <img src="mypro.png" alt="Ombeni Mangaiko">
+</div>
+    <!-- Text Content -->
+    <div class="about-text">
+      <h2>Meet Ombeni Mangaiko</h2>
+      <p>
+        I’m a purpose-driven <strong>Front-End Developer</strong> passionate about 
+        creating modern, responsive, and user-friendly web applications.  
+        With experience in HTML, CSS, and JavaScript, I design and build 
+        solutions that bridge creativity, technology, and real-world impact.  
+        <br><br>
+        My mission is to empower businesses and individuals by turning ideas 
+        into beautiful digital experiences.
+      </p>
+      <a href="#home" class="btn1" >Read Full Bio</a>
+    </div>
+  </div>
+</section>
+
+<!-- HERO: swap the <img> src with your front-end image file (e.g. "front-end.png") if you have one -->
+  <section class="banner" role="banner">
+    <div class="banner-img" aria-hidden="true">
+      <!-- Inline SVG "monitor + code" icon as default -->
+      <svg width="70" height="70" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1.5" y="3.5" width="21" height="14" rx="1.2" stroke="#ffcc00" stroke-width="1.2" fill="rgba(255,204,0,0.04)"/>
+        <path d="M8 12l2-1-2-1" stroke="#ffcc00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M16 12l-2-1 2-1" stroke="#ffcc00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="7.2" y="17.5" width="9.6" height="1.2" rx=".6" fill="#222"/>
+      </svg>
+      <!-- To use your image instead, replace the SVG above with:
+           <img src="assets/front-end.png" alt="Front-end illustration"> -->
+    </div>
+
+    <div class="banner-content">
+      <h1>Insights & Ideas — Front-end Thinking</h1>
+      <p>Short notes, UX ideas, and front-end patterns I use when building accessible, fast, and delightful interfaces.</p>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section class="insights" role="main">
+    <section aria-labelledby="insights-heading">
+      <h2 id="insights-heading" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">Insights & Ideas</h2>
+
+      <div class="insights-grid">
+
+        <!-- Card 1 -->
+        <article class="idea-card">
+          <div class="idea-icon" aria-hidden="true">
+            <!-- small code-brackets icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 17L5 12L10 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M14 17L19 12L14 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="idea-body">
+            <h3>Build small, test often</h3>
+            <p>Shippable, tiny features let you learn faster. Use feature flags and experiments to validate direction early.</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="idea-card">
+          <div class="idea-icon" aria-hidden="true">
+            <!-- accessibility icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="8" r="1.6" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M6 21v-2.5a3.5 3.5 0 0 1 3.5-3.5h5A3.5 3.5 0 0 1 18 18.5V21" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="idea-body">
+            <h3>Accessibility first</h3>
+            <p>Start with semantic HTML, keyboard flows, and ARIA where necessary — accessibility is not an add-on.</p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="idea-card">
+          <div class="idea-icon" aria-hidden="true">
+            <!-- performance / rocket -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2s3 1.2 5.1 3.3c2 2 2.6 5 2.6 5s-2 0-4-1.2C13.2 8 12 2 12 2z" stroke="currentColor" stroke-width="1.2" fill="none"/>
+              <path d="M6 18c0 0 3-1 6-4s4-6 4-6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="idea-body">
+            <h3>Measure real performance</h3>
+            <p>Use real user metrics (FID, LCP, CLS) and audit critical journeys — perceived speed matters as much as raw numbers.</p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="idea-card">
+          <div class="idea-icon" aria-hidden="true">
+            <!-- design / palette -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3a9 9 0 1 0 9 9c0-3.9-3.9-6.7-7.8-6.9A2 2 0 0 1 12 3z" stroke="currentColor" stroke-width="1.2" fill="none"/>
+              <circle cx="7.5" cy="10.5" r="0.9" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="idea-body">
+            <h3>Design with constraints</h3>
+            <p>Set limits on color, typography, and animation early — constraints speed decisions and improve cohesion.</p>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="idea-card">
+          <div class="idea-icon" aria-hidden="true">
+            <!-- collaboration / handshake -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 12l4 4 6-6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M17 7l4 4-6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="idea-body">
+            <h3>Pair design & dev</h3>
+            <p>Tight collaboration between designers and developers avoids rework and produces more practical, polished results.</p>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="idea-card">
+          <div class="idea-icon" aria-hidden="true">
+            <!-- learning / book -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+              <path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="idea-body">
+            <h3>Document patterns</h3>
+            <p>Capture your UI patterns (code + rationale). Good documentation saves time when you or others revisit the project later.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </section>
+<section class="speaking">
+  <h2>🎤 Speaking & Media</h2>
+
+  <div class="media-grid">
+
+    <div class="media-card">
+      <img src="istockphoto-1217350997-612x612.jpg" alt="Tech Conference">
+      <div class="media-content">
+        <h3>Tech Summit 2025</h3>
+        <p>Spoke about building scalable front-end systems with accessibility in mind.</p>
+        <a href="https://www.example.com/watch-tech-summit-2025" target="_blank" rel="noopener">Watch Talk</a>
+      </div>
+    </div>
+
+    <div class="media-card">
+      <img src="pexels-keira-burton-6147046.jpg" alt="Podcast">
+      <div class="media-content">
+        <h3>CodeCast Podcast</h3>
+        <p>Featured guest on “The Future of Web Development”.</p>
+        <a href="https://www.example.com/codecast-podcast-episode" target="_blank" rel="noopener">Listen Episode</a>
+      </div>
+    </div>
+
+    <div class="media-card">
+      <img src="istockphoto-1215759524-612x612.jpg" alt="Media Interview">
+      <div class="media-content">
+        <h3>Dev Weekly Magazine</h3>
+        <p>Interviewed on how design and dignity can reshape user experiences.</p>
+        <a href="https://www.example.com/dev-weekly-article" target="_blank" rel="noopener">Read Article</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+ <section class="cta">
+    <h2>🚀 Let’s Build Something Meaningful Together</h2>
+    <p>
+      I collaborate with teams and individuals who believe in creating lasting impact. 
+      If you’re looking for a professional partner to bring your vision to life, let’s connect.
+    </p>
+    <a href="mailto:ombeni@example.com">Start a Conversation</a>
+    <small>Or connect with me on <a href="https://www.linkedin.com" style="color:#ffffff; text-decoration:none;">LinkedIn</a></small>
+  </section>
+  
+
+  </section>
+  
+
+
+
+  <!-- 🔹 About Section hidden-->
+  <section id="bioLink" class="section">
+    <section class="bio">
+      <div class="bio-content">
+    <h1>From Kakuma to Global Innovation —</h1>
+      <h1>A Journey Rooted in Purpose</h1>
+    <p>
+      I’m <strong>Ombeni Mangaiko</strong>, a front-end developer, tech founder, and advocate for digital inclusion. 
+      I specialize in <strong>building engaging, responsive, and user-friendly web experiences</strong> 
+      that connect people and ideas. My mission is to 
+      <strong>unlock brilliance where it’s least expected—and most needed</strong>, 
+      turning challenges into innovative solutions through code, design, and creativity.
+    </p>
+  </div>
+</section>
+<!-- boilerplate for additional sections ends here -->
+<!-- A Quick Introduction starts here -->
+<section class="Quick">
+  <div class="Quick-container">
+    <h2>A Quick Introduction</h2>
+    <p>
+      My name is <strong>Ombeni Mangaiko</strong>, a <strong>Front-End Developer</strong>, purpose-driven leader, 
+      and tech entrepreneur raised in the <strong>Kakuma Refugee Camp</strong>. I specialize in building engaging,responsive, and user-friendly web experiences while also creating systems that unlock opportunities for marginalized communities — through freelancing, design, commerce, and food.
+    </p>
+    <p>
+      My work bridges <strong>innovation and advocacy</strong>. Whether coding clean interfaces, launching platforms 
+      like <strong>Opengates</strong>, shaping creative storytelling through <strong>Pixart</strong>, or exploring inclusive food experiences with <strong>Nouriva</strong>, I lead with clarity, creativity, and an unwavering belief in the brilliance of displaced communities.
+    </p>
+  </div>
+</section>
+<!-- A Quick Introduction ends here -->
+
+<!-- this is why i lead section starts here -->
+<section id="why-i-lead" class="why-lead">
+  <div class="why-lead-container">
+    <h2>Why I Lead</h2>
+    <p>
+      I lead because I believe in <strong>systems, not charity — in equity, not dependency</strong>. 
+      Leadership, to me, means designing environments where people in the hardest places can still 
+      rise, build, and thrive.
+    </p>
+    <p>
+      My mission is to <strong>unlock brilliance where it’s least expected and most needed</strong> — 
+      to build platforms that don’t just function, but inspire. Whether it’s tech, design, or food, 
+      everything I create is about dignity, access, and long-term change.
+    </p>
+  </div>
+</section>
+<!-- this is why i lead section ends here -->
+
+<!-- Timeline Section starts here -->
+  <section class="timeline-container">
+      <div class="timeline-header">
+        <h2>Career Timeline</h2>
+   
+          <div class="timeline">
+        <!-- Card 1 -->
+        <div class="timeline-item">
+          <div class="dot"></div>
+          <div class="content">
+            <div class="card-icon"><i class="fas fa-cogs"></i></div>
+                <span class="date">2022 – 2024</span>
+                <h3>Software Engineer, TechFlow</h3>
+                <p>Developed and maintained core features for a B2B analytics dashboard using Vue and REST APIs.</p>
+                </div>
+              </div>
+      <!-- Card 2 -->
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="content">
+        <div class="card-icon"><i class="fas fa-code"></i></div>
+        <span class="date">2025 – Present</span>
+        <h3>Lead Front-End Developer, NovaTech</h3>
+        <p>Leading scalable component architecture in React. Focused on performance and accessibility.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="content">
+        <div class="card-icon"><i class="fas fa-paint-brush"></i></div>
+        <span class="date">2023 – 2025</span>
+        <h3>UI/UX Designer, Kreative Studio</h3>
+        <p>Created design systems and mobile-first prototypes with Figma and CSS frameworks.</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="content">
+        <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+        <span class="date">2021 – 2023</span>
+        <h3>Front-End Developer, CodeNest</h3>
+        <p>Built SPA dashboards with Vue.js, improved lighthouse scores from 60 to 95+.</p>
+        </div>
+      </div>
+      <!-- Card 5 -->
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="content">
+          <div class="icon"><i class="fas fa-rocket"></i></div>
+          <span class="date">2020 – 2021</span>
+          <h3>Startup Founder</h3>
+          <p>Founded and scaled a SaaS MVP for design feedback, acquired by a mid-sized agency.</p>
+        </div>
+      </div>
+      <!-- Card 6 -->
+        <div class="timeline-item">
+          <div class="dot"></div>
+              <div class="content">
+              <div class="card-icon"><i class="fas fa-user-tie"></i> </div>
+              <span class="date">2022 – 2024</span>
+              <h3>Senior Developer, UICore</h3>
+              <p>Implemented component libraries and led team design sprints.</p>
+            </div>
+        </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- this is Leadership Values section start -->
+   <section class="leader">
+    <div class="row-leader">
+        <h1>Leadership Values</h1>
+      </div>
+    <div class="text-leader">
+      <div class="text-row">
+      <div class="text-colum">
+        <h2>Core Principles</h2>
+        <p>
+          I believe in building systems that create fairness — not dependence. Empowerment starts with equal access to opportunity.</p>
+      </div>
+      <div class="text-colum">
+        <h2>Inclusivity</h2>
+        <p>
+          I believe in creating environments where everyone feels valued and included. Diversity drives innovation and growth.
+        </p>
+      </div>
+      </div>
+      <div class="text-row">
+      <div class="text-colum">
+        <h2>Empowerment</h2>
+        <p>
+          I believe in providing individuals with the tools and resources they need to succeed. True empowerment comes from fostering a culture of continuous learning and growth.</p>
+      </div>
+      <div class="text-colum">
+        <h2>Purpose Before Popularity</h2>
+        <p>
+          I believe in prioritizing meaningful work over superficial metrics. Success is measured by impact, not just visibility.
+        </p>
+      </div>
+      </div>
+
+    </div>
+   </section>
+
+<section class="resume-section">
+    <h2>Beyond the Resume</h2>
+    <p class="intro">
+      Titles and timelines tell part of the story — but here’s a little more about who I am 
+      beyond the platforms and pitch decks:
+    </p>
+    <ul>
+      <li>I’m a self-taught creative who believes in learning by building — and sharing what I learn with others.</li>
+      <li>I find joy in mentoring youth, especially those who never imagined themselves in tech or entrepreneurship.</li>
+      <li>I care deeply about community — I lead with empathy, and I show up fully where I’m needed.</li>
+      <li>Outside of work, I love exploring culture through food, storytelling, and late-night design experiments.</li>
+    </ul>
+  </section>
+
+  <section id="ventures" class="ventures">
+    <h2><i class="fa-solid fa-rocket"></i> Ventures & Impact</h2>
+    <div class="ventures-grid">
+
+      <!-- 1 -->
+      <div class="venture-card">
+        <h3><i class="fa-solid fa-leaf"></i> GreenTech Hub</h3>
+        <p>A startup incubator helping young entrepreneurs create sustainable solutions for energy, waste, and food systems.</p>
+        <p class="impact">Impact: 50+ startups supported, 10,000+ people reached.</p>
+        <a href="#" class="venture-link">Learn More</a>
+      </div>
+
+      <!-- 2 -->
+      <div class="venture-card">
+        <h3><i class="fa-solid fa-graduation-cap"></i> Digital Learning Platform</h3>
+        <p>Built an online platform offering free coding and design tutorials for underserved communities.</p>
+        <p class="impact">Impact: 5,000 learners trained, 300 jobs created.</p>
+        <a href="#" class="venture-link">Learn More</a>
+      </div>
+
+      <!-- 3 -->
+      <div class="venture-card">
+        <h3><i class="fa-solid fa-hand-holding-heart"></i> Community Fund</h3>
+        <p>Micro-funding initiative providing small grants to grassroots organizations working on health and education.</p>
+        <p class="impact">Impact: $250K distributed, 30 projects funded.</p>
+        <a href="#" class="venture-link">Learn More</a>
+      </div>
+
+      <!-- 4 -->
+      <div class="venture-card">
+        <h3><i class="fa-solid fa-seedling"></i> AgroTech Solutions</h3>
+        <p>Introduced smart irrigation and digital tools to help smallholder farmers boost productivity sustainably.</p>
+        <p class="impact">Impact: 2,000 farms improved, 40% average yield increase.</p>
+        <a href="#" class="venture-link">Learn More</a>
+      </div>
+
+      <!-- 5 -->
+      <div class="venture-card">
+        <h3><i class="fa-solid fa-solar-panel"></i> Solar4All</h3>
+        <p>A renewable energy project installing affordable solar kits in rural schools and clinics.</p>
+        <p class="impact">Impact: 150+ installations, 20,000 people with reliable power.</p>
+        <a href="#" class="venture-link">Learn More</a>
+      </div>
+
+      <!-- 6 -->
+      <div class="venture-card">
+        <h3><i class="fa-solid fa-water"></i> Clean Water Access</h3>
+        <p>Implemented water purification systems in communities facing unsafe drinking water challenges.</p>
+        <p class="impact">Impact: 35 villages served, 50,000+ lives improved.</p>
+        <a href="#" class="venture-link">Learn More</a>
+      </div>
+
+      <!-- 7 -->
+      <div class="venture-card">
+        <h3><i class="fa-solid fa-people-group"></i> Youth Empowerment Network</h3>
+        <p>Created mentorship and entrepreneurship programs to support the next generation of leaders.</p>
+        <p class="impact">Impact: 1,200 youth trained, 80 startups launched.</p>
+        <a href="#" class="venture-link">Learn More</a>
+      </div>
+
+      <!-- 8 -->
+      <div class="venture-card">
+        <h3><i class="fa-solid fa-building-columns"></i> FinTech for Inclusion</h3>
+        <p>Developed mobile banking tools to bring affordable financial services to underserved populations.</p>
+        <p class="impact">Impact: 60,000+ new users gained financial access.</p>
+        <a href="#" class="venture-link">Learn More</a>
+      </div>
+
+      <!-- 9 -->
+      <div class="venture-card">
+        <h3><i class="fa-solid fa-laptop-code"></i> Women in Tech Program</h3>
+        <p>Provided coding bootcamps and scholarships to empower women in the digital economy.</p>
+        <p class="impact">Impact: 500 graduates, 70% employed in tech.</p>
+        <a href="https://anitab.org" target="_blank" class="venture-link">Learn More</a>
+      </div>
+
+      <!-- 10 -->
+      <div class="venture-card">
+        <h3><i class="fa-solid fa-hands-helping"></i> Refugee Support Initiative</h3>
+        <p>Delivered vocational training and small business support for displaced communities.</p>
+        <p class="impact">Impact: 2,500 refugees trained, 600 businesses started.</p>
+        <a href="#" class="venture-link">Learn More</a>
+      </div>
+
+      <!-- 11 -->
+      <div class="venture-card">
+        <h3><i class="fa-solid fa-tree"></i> Reforestation Drive</h3>
+        <p>Organized tree-planting campaigns to restore degraded lands and fight climate change.</p>
+        <p class="impact">Impact: 1M+ trees planted across 10 regions.</p>
+        <a href="#" class="venture-link">Learn More</a>
+      </div>
+
+      <!-- 12 -->
+      <div class="venture-card">
+        <h3><i class="fa-solid fa-clinic-medical"></i> Mobile Health Clinics</h3>
+        <p>Brought essential healthcare services to remote areas using mobile medical units.</p>
+        <p class="impact">Impact: 40,000 patients served annually.</p>
+        <a href="#" class="venture-link">Learn More</a>
+      </div>
+
+    </div>
+  </section>
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <h2>Let’s Collaborate</h2>
+    <p>
+      If you're building for impact, inclusion, or innovation — I’d love to connect.  
+      Whether it’s consulting, mentoring, speaking, or co-creating a venture,  
+      I’m here for meaningful work that matters.
+    </p>
+    <div class="cta-buttons">
+      <a href="#contact" class="btn-primary">Contact Me</a>
+      <a href="cv.pdf" class="btn-outline">Download CV</a>
+    </div>
+  </section>
+
+  </section>
+
+
+
+
+ <!-- 🔹 Skills Section -->
+<section id="skillsLink" class="section">
+ <section class="skills">
+  <h2>Front-End & Related Skills</h2>
+  <p>I am a front-end developer experienced in building responsive, interactive, and modern web applications using a wide range of tools and frameworks.</p>
+
+  <div class="skills-list">
+    <!-- 1-5 -->
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+      <span>HTML5</span>
+      <p>Semantic markup for structured web content.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+      <span>CSS3</span>
+      <p>Styling websites with responsive layouts and animations.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+      <span>JavaScript</span>
+      <p>Dynamic and interactive functionality for web apps.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+      <span>React.js</span>
+      <p>Building component-based single-page applications.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue.js">
+      <span>Vue.js</span>
+      <p>Reactive UI frameworks for modern web apps.</p>
+    </div>
+
+    <!-- 6-10 -->
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular">
+      <span>Angular</span>
+      <p>Full-featured front-end framework for enterprise apps.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap">
+      <span>Bootstrap</span>
+      <p>Responsive layouts using pre-built components.</p>
+    </div>
+    <div class="skill">
+ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+      <span>Python</span>
+      <p>Basic scripting and automation for web tasks.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" alt="Sass">
+      <span>Sass / SCSS</span>
+      <p>Advanced CSS preprocessor for reusable styles.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" alt="jQuery">
+      <span>jQuery</span>
+      <p>DOM manipulation and simpler JS scripting.</p>
+    </div>
+
+    <!-- 11-15 -->
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+      <span>Git & GitHub</span>
+      <p>Version control and collaboration on projects.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" alt="NPM">
+      <span>NPM</span>
+      <p>Package management for web projects.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" alt="Webpack">
+      <span>Webpack</span>
+      <p>Module bundler for modern JavaScript apps.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code">
+      <span>VS Code</span>
+      <p>Primary code editor with extensions for productivity.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="Photoshop">
+      <span>Adobe Photoshop</span>
+      <p>Image editing and graphic design for web assets.</p>
+    </div>
+
+    <!-- 16-20 -->
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma">
+      <span>Figma</span>
+      <p>Designing wireframes, prototypes, and UI mockups.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="Adobe XD">
+      <span>Adobe XD</span>
+      <p>UI/UX design and prototyping tool for web apps.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" alt="Adobe Illustrator">
+      <span>Adobe Illustrator</span>
+      <p>Creating vector graphics for web and branding.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" alt="WordPress">
+      <span>WordPress</span>
+      <p>Building and customizing CMS-based websites.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP">
+      <span>PHP</span>
+      <p>Basic back-end scripting for dynamic websites.</p>
+    </div>
+
+    <!-- 21-25 -->
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+      <span>MySQL</span>
+      <p>Database management for storing web application data.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+      <span>Node.js</span>
+      <p>JavaScript runtime for server-side development.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express.js">
+      <span>Express.js</span>
+      <p>Back-end framework for Node.js applications.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" alt="Markdown">
+      <span>Markdown</span>
+      <p>Writing formatted content for documentation and blogs.</p>
+    </div>
+    <div class="skill">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" alt="GitLab">
+      <span>GitLab</span>
+      <p>Version control, CI/CD, and project collaboration.</p>
+    </div>
+  </div>
+</section>
+<section class="collaborate">
+  <h2>Want to Collaborate?</h2>
+  <p>I’m always open to partnerships that align with impact, inclusion, and innovation. Let’s work together to build something meaningful.</p>
+<!-- Email button -->
+<a href="https://wa.me/254741546807" class="contact-btn">
+  Message Me
+</a>
+</section>
+</section
+
+<section id="servicesLink" class="section">
+<section class="services">
+  <h2>Advanced ICT Training Services</h2>
+  <p>Empowering individuals and teams with advanced ICT skills, practical knowledge, and hands-on training.</p>
+
+  <div class="services-list">
+    <div class="service" data-details="Learn networking concepts, setup, and troubleshooting for enterprise systems.">
+      <img src="https://cdn-icons-png.flaticon.com/512/1055/1055646.png" alt="Networking">
+      <h3>Computer Networking</h3>
+      <p>Learn how to setup and manage computer networks professionally.</p>
+    </div>
+
+    <div class="service" data-details="Hands-on cybersecurity training, threat detection, and data protection.">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" alt="Cybersecurity">
+      <h3>Cybersecurity</h3>
+      <p>Protect systems and data from cyber threats effectively.</p>
+    </div>
+
+    <div class="service" data-details="Advanced programming lessons in Python, JavaScript, and automation.">
+      <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="Programming">
+      <h3>Programming & Scripting</h3>
+      <p>Develop skills in Python, JavaScript, and automation scripting.</p>
+    </div>
+
+    <div class="service" data-details="Build responsive, interactive web applications using modern frameworks.">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919851.png" alt="Web Development">
+      <h3>Web Development</h3>
+      <p>Create responsive and scalable websites and web apps.</p>
+    </div>
+
+    <div class="service" data-details="Hands-on lessons on SQL, MySQL, and data management for web and enterprise applications.">
+      <img src="https://cdn-icons-png.flaticon.com/512/2910/2910765.png" alt="Database">
+      <h3>Database Management</h3>
+      <p>Manage and query databases efficiently for real projects.</p>
+    </div>
+
+    <div class="service" data-details="Training on cloud platforms, virtual machines, deployment, and infrastructure management.">
+      <img src="https://cdn-icons-png.flaticon.com/512/3209/3209433.png" alt="Cloud Computing">
+      <h3>Cloud & Virtualization</h3>
+      <p>Learn cloud computing and virtualization for modern IT solutions.</p>
+    </div>
+
+    <div class="service" data-details="Mastering Microsoft Office, Google Workspace, and productivity tools for professional environments.">
+      <img src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png" alt="Office Productivity">
+      <h3>Advanced Office Tools</h3>
+      <p>Master productivity tools like Microsoft Office and Google Workspace.</p>
+    </div>
+  </div>
+
+  <div id="service-detail" class="service-detail">
+    <span id="close-detail">&times;</span>
+    <p id="detail-text"></p>
+  </div>
+</section>
+</section>
+
+<section id="portfolioLink" class="section">
+<section class="portfolio">
+  <h2>My Portfolio</h2>
+  <p>Here are some of the projects I have worked on, showcasing my front-end development and ICT training work.</p>
+
+  <div class="portfolio-list">
+    <!-- Project 1 -->
+    <div class="portfolio-item" data-details="Built a responsive company website using HTML, CSS, and JavaScript.">
+      <img src="https://via.placeholder.com/300x200" alt="Project 1">
+      <h3>Company Website</h3>
+      <p>Responsive HTML/CSS/JS website for a local business.</p>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="portfolio-item" data-details="Created a web-based dashboard for tracking student progress.">
+      <img src="https://via.placeholder.com/300x200" alt="Project 2">
+      <h3>Student Dashboard</h3>
+      <p>Interactive dashboard to monitor student performance.</p>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="portfolio-item" data-details="Designed an e-commerce front-end with HTML, CSS, and JS.">
+      <img src="https://via.placeholder.com/300x200" alt="Project 3">
+      <h3>E-Commerce Front-End</h3>
+      <p>Modern, responsive front-end for an online shop.</p>
+    </div>
+
+    <!-- Add more projects as needed -->
+  </div>
+
+  <div id="portfolio-detail" class="portfolio-detail">
+    <span id="close-portfolio">&times;</span>
+    <p id="portfolio-text"></p>
+  </div>
+</section>
+
+</section>
+
+  <!-- 🔹 JavaScript for Navigation -->
+  <script src="bio.js"></script>
+
+
+   <footer id="footer">
+    <div class="txt-left">
+      <strong>Ombeni Mangahiko</strong>
+      © 2025 All rights reserved. Built with purpose.
+    </div>
+    <div class="txt-right">
+ <ul>
+      <li><a href="#" id="homeLink">Home</a></li>
+      <li><a href="#" id="aboutLink">About</a></li>
+      <li><a href="#" id="skillsLinkBtn">Skills</a></li>
+      <li><a href="#" id="servicesLink">Services</a></li>
+      <li><a href="#" id="portfolioLink">Portfolio</a></li>
+      <li><a href="#" id="contactLink">Contact</a></li>
+    </ul>
+    </div>
+  </footer>
+</body>
+</html>
